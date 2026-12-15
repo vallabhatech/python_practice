@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Practice Lab | Source Browser</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header><div class="wrap"><p class="eyebrow">VALLABHA / PRACTICE LAB</p>
+    <h1 id="title">Source browser</h1>
+    <p>Explore the project files, examples and setup instructions.</p>
+    <nav id="projects" aria-label="Practice projects">
+      <a href="https://github.com/vallabhatech/html_practice">HTML repo</a>
+      <a href="https://github.com/vallabhatech/java_practice">Java repo</a>
+      <a href="https://github.com/vallabhatech/python_practice">Python repo</a>
+      <a href="https://github.com/vallabhatech/sql_practice">SQL repo</a>
+    </nav>
+  </div></header>
+  <main class="wrap layout">
+    <aside>
+      <label for="search">Find a file</label>
+      <input id="search" type="search" placeholder="Search paths or code">
+      <p id="count" role="status"></p>
+      <div id="files" aria-label="Project files"></div>
+    </aside>
+    <section class="viewer" aria-label="File viewer">
+      <div class="bar"><h2 id="filename">Loading files…</h2><button id="copy" type="button" disabled>Copy</button></div>
+      <p id="status" role="status"></p>
+      <pre tabindex="0"><code id="code"></code></pre>
+    </section>
+  </main>
+  <footer class="wrap">Built by Surishetty Harivallabha Sai · <a href="https://github.com/vallabhatech">GitHub profile</a></footer>
+</body>
+</html>

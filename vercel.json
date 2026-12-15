@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "echo 'No dependencies required for the source browser'",
+  "buildCommand": "python3 tools/build_site.py",
+  "outputDirectory": "public"
+}
